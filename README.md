@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3513-number-of-unique-xor-triplets-i](https://github.com/KOD-GIT/DSA-IN-C/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/KOD-GIT/DSA-IN-C/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/KOD-GIT/DSA-IN-C/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KOD-GIT/DSA-IN-C/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/KOD-GIT/DSA-IN-C/tree/master/4256-construct-uniform-parity-array-i) |
 | [4285-smallest-stable-index-ii](https://github.com/KOD-GIT/DSA-IN-C/tree/master/4285-smallest-stable-index-ii) |
 ## Hash Table
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/KOD-GIT/DSA-IN-C/tree/master/0678-valid-parenthesis-string) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/KOD-GIT/DSA-IN-C/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/KOD-GIT/DSA-IN-C/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
+| [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KOD-GIT/DSA-IN-C/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Number Theory
 |  |
 | ------- |
